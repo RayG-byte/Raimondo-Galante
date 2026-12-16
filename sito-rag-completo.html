@@ -1,0 +1,1417 @@
+<!-- VERSIONE AUTONOMA A FILE SINGOLO — Raimondo Galante
+     Stile e script incorporati: si apre con doppio clic, senza cartelle.
+     Da completare: KOFI_URL (link al profilo Ko-fi).
+     Il sito completo (index.html + css/ + js/) e la versione da pubblicare. -->
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raimondo Galante — Filosofo, poeta, scrittore | Ferrara</title>
+<meta name="description" content="Raimondo Galante, filosofo e scrittore ferrarese. Saggi su Guy Debord e il situazionismo, poesia, scacchi, tarologia, divulgazione culturale. Sostieni il progetto culturale.">
+<meta property="og:title" content="Raimondo Galante — Filosofo, poeta, scrittore">
+<meta property="og:description" content="Saggi su Debord e il situazionismo, poesia, scacchi, divulgazione. Sostieni il progetto culturale.">
+<meta property="og:type" content="website">
+
+
+<style type="text/css">@font-face {font-family:'Cormorant Garamond';font-style:normal;font-weight:400;src:url(/cf-fonts/v/cormorant-garamond/5.2.11/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Cormorant Garamond';font-style:normal;font-weight:400;src:url(/cf-fonts/v/cormorant-garamond/5.2.11/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Cormorant Garamond';font-style:normal;font-weight:400;src:url(/cf-fonts/v/cormorant-garamond/5.2.11/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Cormorant Garamond';font-style:normal;font-weight:400;src:url(/cf-fonts/v/cormorant-garamond/5.2.11/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Cormorant Garamond';font-style:normal;font-weight:400;src:url(/cf-fonts/v/cormorant-garamond/5.2.11/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Cormorant Garamond';font-style:normal;font-weight:600;src:url(/cf-fonts/v/cormorant-garamond/5.2.11/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Cormorant Garamond';font-style:normal;font-weight:600;src:url(/cf-fonts/v/cormorant-garamond/5.2.11/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Cormorant Garamond';font-style:normal;font-weight:600;src:url(/cf-fonts/v/cormorant-garamond/5.2.11/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Cormorant Garamond';font-style:normal;font-weight:600;src:url(/cf-fonts/v/cormorant-garamond/5.2.11/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Cormorant Garamond';font-style:normal;font-weight:600;src:url(/cf-fonts/v/cormorant-garamond/5.2.11/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Cormorant Garamond';font-style:normal;font-weight:700;src:url(/cf-fonts/v/cormorant-garamond/5.2.11/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Cormorant Garamond';font-style:normal;font-weight:700;src:url(/cf-fonts/v/cormorant-garamond/5.2.11/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Cormorant Garamond';font-style:normal;font-weight:700;src:url(/cf-fonts/v/cormorant-garamond/5.2.11/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Cormorant Garamond';font-style:normal;font-weight:700;src:url(/cf-fonts/v/cormorant-garamond/5.2.11/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Cormorant Garamond';font-style:normal;font-weight:700;src:url(/cf-fonts/v/cormorant-garamond/5.2.11/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Cormorant Garamond';font-style:italic;font-weight:400;src:url(/cf-fonts/v/cormorant-garamond/5.2.11/latin/wght/italic.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Cormorant Garamond';font-style:italic;font-weight:400;src:url(/cf-fonts/v/cormorant-garamond/5.2.11/latin-ext/wght/italic.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Cormorant Garamond';font-style:italic;font-weight:400;src:url(/cf-fonts/v/cormorant-garamond/5.2.11/cyrillic/wght/italic.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Cormorant Garamond';font-style:italic;font-weight:400;src:url(/cf-fonts/v/cormorant-garamond/5.2.11/vietnamese/wght/italic.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Cormorant Garamond';font-style:italic;font-weight:400;src:url(/cf-fonts/v/cormorant-garamond/5.2.11/cyrillic-ext/wght/italic.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/greek-ext/wght/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/greek-ext/wght/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/greek-ext/wght/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}</style>
+  <style>
+/* ============================================================
+   Raimondo Galante — sito personale
+   Veste editoriale con ornamenti tematici:
+   scacchiera (scacchi) · quadrante (tarologia) · cerchio (Debord)
+   linea poetica (poesia) · filo d'ottone (grafia)
+   ============================================================ */
+
+:root{
+  /* inchiostro e carta */
+  --ink:#16130f;
+  --ink-soft:#3a342e;
+  --muted:#736a60;
+  --paper:#faf7f2;
+  --paper-alt:#f2ece2;
+  --paper-deep:#e8dfd1;
+
+  /* accenti tematici */
+  --accent:#8a2f2a;        /* rosso ossido ferrarese */
+  --accent-soft:#a8473f;
+  --brass:#a8853f;         /* ottone */
+  --indigo:#2c3e5c;        /* notte / poesia */
+  --sage:#5c6b52;          /* organico / olistico */
+  --plum:#5a3448;          /* esoterico */
+
+  --line:#ddd4c6;
+  --line-soft:#e9e2d6;
+  --max:1120px;
+  --serif:"Cormorant Garamond","Iowan Old Style",Palatino,"Book Antiqua",Georgia,serif;
+  --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--serif);
+  font-size:19px;
+  line-height:1.72;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+  overflow-x:hidden;
+}
+
+/* grana di fondo */
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  z-index:0;
+  opacity:.5;
+  background-image:
+    radial-gradient(rgba(22,19,15,.028) 1px, transparent 1px),
+    radial-gradient(rgba(22,19,15,.022) 1px, transparent 1px);
+  background-size:3px 3px, 7px 7px;
+  background-position:0 0, 2px 3px;
+}
+main, header, footer{position:relative; z-index:1}
+
+/* ------------------------------------------------------------
+   ORNAMENTO 1 — Scacchiera: fascia sottile usata come divisore
+   ------------------------------------------------------------ */
+.ornament-chess{
+  height:14px;
+  background-image:
+    linear-gradient(45deg, var(--ink) 25%, transparent 25%, transparent 75%, var(--ink) 75%),
+    linear-gradient(45deg, var(--ink) 25%, transparent 25%, transparent 75%, var(--ink) 75%);
+  background-size:14px 14px;
+  background-position:0 0, 7px 7px;
+  background-color:var(--paper-alt);
+  opacity:.85;
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+}
+
+/* ------------------------------------------------------------
+   ORNAMENTO 2 — Quadrante dei tarocchi
+   ------------------------------------------------------------ */
+.ornament-wheel{
+  height:64px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:.9rem;
+  background:var(--paper-alt);
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+  overflow:hidden;
+  position:relative;
+}
+.ornament-wheel::before,
+.ornament-wheel::after{
+  content:"";
+  flex:1;
+  height:1px;
+  background:linear-gradient(90deg, transparent, var(--brass), transparent);
+  opacity:.6;
+}
+.wheel{
+  width:34px; height:34px;
+  border:1px solid var(--plum);
+  border-radius:50%;
+  position:relative;
+  flex:none;
+  opacity:.55;
+}
+.wheel::before{
+  content:"";
+  position:absolute; inset:4px;
+  border:1px solid var(--plum);
+  border-radius:50%;
+  border-style:dashed;
+}
+.wheel::after{
+  content:"";
+  position:absolute;
+  inset:50% auto auto 50%;
+  width:1px; height:14px;
+  background:var(--plum);
+  transform-origin:top center;
+  transform:translate(-50%,0) rotate(38deg);
+}
+.wheel-spokes{
+  position:absolute; inset:9px;
+  border-radius:50%;
+  background:
+    repeating-conic-gradient(var(--plum) 0deg 1deg, transparent 1deg 45deg);
+  opacity:.5;
+}
+
+/* ------------------------------------------------------------
+   ORNAMENTO 3 — Cerchio dello spettacolo (Debord)
+   ------------------------------------------------------------ */
+.ornament-spectacle{
+  height:78px;
+  background:
+    radial-gradient(circle at 50% 50%, transparent 22px, var(--accent) 22px, var(--accent) 22.6px, transparent 22.6px),
+    radial-gradient(circle at 50% 50%, transparent 38px, rgba(138,47,42,.35) 38px, rgba(138,47,42,.35) 38.5px, transparent 38.5px),
+    radial-gradient(circle at 50% 50%, transparent 54px, rgba(168,133,63,.3) 54px, rgba(168,133,63,.3) 54.4px, transparent 54.4px),
+    var(--paper-deep);
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+  position:relative;
+  overflow:hidden;
+}
+.ornament-spectacle::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:repeating-conic-gradient(rgba(138,47,42,.9) 0deg .6deg, transparent .6deg 15deg);
+  -webkit-mask-image:radial-gradient(circle at 50% 50%, #000 55px, transparent 56px);
+  mask-image:radial-gradient(circle at 50% 50%, #000 55px, transparent 56px);
+  opacity:.5;
+}
+
+/* ------------------------------------------------------------
+   ORNAMENTO 4 — Linea poetica
+   ------------------------------------------------------------ */
+.ornament-verse{
+  height:34px;
+  background:var(--indigo);
+  position:relative;
+  overflow:hidden;
+  border-top:1px solid rgba(255,255,255,.1);
+  border-bottom:1px solid rgba(255,255,255,.1);
+}
+.ornament-verse::before{
+  content:"";
+  position:absolute;
+  left:0; right:0; top:50%;
+  height:1px;
+  background:linear-gradient(90deg,
+    transparent, rgba(250,247,242,.5) 12%, rgba(250,247,242,.15) 40%,
+    rgba(250,247,242,.5) 62%, transparent);
+}
+.ornament-verse::after{
+  content:"· · · · · · ·";
+  position:absolute;
+  top:50%; left:50%;
+  transform:translate(-50%,-50%);
+  background:var(--indigo);
+  padding:0 .8rem;
+  color:var(--brass);
+  font-size:1rem;
+  letter-spacing:.4em;
+}
+
+/* ------------------------------------------------------------
+   ORNAMENTO 5 — Angolo decorato per le card
+   ------------------------------------------------------------ */
+.card, .presence-list li, .card-quote{position:relative}
+.card::after,
+.presence-list li::after,
+.card-quote::after{
+  content:"";
+  position:absolute;
+  right:6px; bottom:6px;
+  width:18px; height:18px;
+  border-right:1px solid var(--brass);
+  border-bottom:1px solid var(--brass);
+  opacity:.5;
+  pointer-events:none;
+  transition:opacity .3s, width .3s, height .3s;
+}
+.card:hover::after,
+.presence-list li:hover::after{
+  opacity:1;
+  width:24px; height:24px;
+}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;
+  top:0;
+  z-index:60;
+  background:rgba(250,247,242,.9);
+  backdrop-filter:blur(10px) saturate(120%);
+  border-bottom:1px solid var(--line);
+}
+.site-header::after{
+  content:"";
+  display:block;
+  height:3px;
+  background:linear-gradient(90deg,
+    var(--accent) 0 25%, var(--brass) 25% 50%, var(--indigo) 50% 75%, var(--sage) 75% 100%);
+  opacity:.75;
+}
+.nav-wrap{
+  max-width:var(--max);
+  margin:0 auto;
+  padding:.75rem 1.6rem;
+  display:flex;
+  align-items:center;
+  gap:1rem;
+  flex-wrap:wrap;
+}
+.brand{display:flex; align-items:center; gap:.7rem; text-decoration:none; margin-right:auto}
+.brand-mark{
+  font-family:var(--serif);
+  font-weight:700;
+  font-size:.82rem;
+  letter-spacing:.08em;
+  color:var(--paper);
+  background:var(--ink);
+  width:2.1rem; height:2.1rem;
+  display:grid; place-items:center;
+  border-radius:2px;
+  position:relative;
+}
+/* scacchettatura nel monogramma */
+.brand-mark::after{
+  content:"";
+  position:absolute; inset:0;
+  background:
+    linear-gradient(45deg, rgba(255,255,255,.14) 25%, transparent 25%, transparent 75%, rgba(255,255,255,.14) 75%),
+    linear-gradient(45deg, rgba(255,255,255,.14) 25%, transparent 25%, transparent 75%, rgba(255,255,255,.14) 75%);
+  background-size:6px 6px;
+  background-position:0 0, 3px 3px;
+}
+.brand-text{
+  font-family:var(--sans);
+  font-weight:500;
+  font-size:.9rem;
+  letter-spacing:.02em;
+  color:var(--ink);
+}
+.nav-toggle{
+  display:none;
+  background:none;
+  border:1px solid var(--line);
+  border-radius:3px;
+  font-size:1.05rem;
+  padding:.2rem .55rem;
+  cursor:pointer;
+  color:var(--ink);
+  line-height:1;
+}
+.nav-links{
+  list-style:none;
+  display:flex;
+  gap:1.5rem;
+  margin:0; padding:0;
+  font-family:var(--sans);
+  font-size:.83rem;
+  letter-spacing:.05em;
+}
+.nav-links a{
+  text-decoration:none;
+  color:var(--ink-soft);
+  padding-bottom:3px;
+  border-bottom:1px solid transparent;
+  transition:color .2s, border-color .2s;
+}
+.nav-links a:hover{color:var(--accent); border-bottom-color:var(--accent)}
+.nav-links li:nth-child(1) a:hover{color:var(--accent)}
+.nav-links li:nth-child(2) a:hover{color:var(--plum)}
+.nav-links li:nth-child(3) a:hover{color:var(--indigo)}
+.nav-links li:nth-child(4) a:hover{color:var(--sage)}
+.nav-links li:nth-child(5) a:hover{color:var(--brass)}
+.nav-links li:nth-child(6) a:hover{color:var(--accent-soft)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;
+  padding:6rem 1.6rem 4.5rem;
+  overflow:hidden;
+  border-bottom:1px solid var(--line);
+}
+.hero-bg{
+  position:absolute;
+  inset:0;
+  background:
+    radial-gradient(760px 460px at 78% 8%, rgba(168,133,63,.18) 0%, transparent 62%),
+    radial-gradient(900px 520px at 8% 92%, rgba(138,47,42,.10) 0%, transparent 65%),
+    radial-gradient(600px 400px at 95% 85%, rgba(44,62,92,.10) 0%, transparent 60%),
+    linear-gradient(180deg,#fbf8f4 0%, var(--paper-alt) 100%);
+}
+/* filo d'ottone */
+.hero-bg::before{
+  content:"";
+  position:absolute;
+  left:calc(50% + 300px);
+  top:0; bottom:0;
+  width:1px;
+  background:linear-gradient(180deg, transparent, var(--brass), transparent);
+  opacity:.35;
+}
+/* scacchiera grande, appena percettibile in alto a destra */
+.hero-bg::after{
+  content:"";
+  position:absolute;
+  right:-40px; top:-40px;
+  width:280px; height:280px;
+  background-image:
+    linear-gradient(45deg, rgba(22,19,15,.055) 25%, transparent 25%, transparent 75%, rgba(22,19,15,.055) 75%),
+    linear-gradient(45deg, rgba(22,19,15,.055) 25%, transparent 25%, transparent 75%, rgba(22,19,15,.055) 75%);
+  background-size:70px 70px;
+  background-position:0 0, 35px 35px;
+  transform:rotate(12deg);
+  opacity:.75;
+}
+.hero-inner{position:relative; max-width:var(--max); margin:0 auto}
+.eyebrow{
+  font-family:var(--sans);
+  font-size:.7rem;
+  letter-spacing:.22em;
+  text-transform:uppercase;
+  color:var(--accent);
+  margin:0 0 1.4rem;
+  display:flex;
+  align-items:center;
+  gap:.8rem;
+}
+.eyebrow::before{
+  content:"";
+  width:2.4rem; height:1px;
+  background:var(--brass);
+  flex:none;
+}
+.hero h1{
+  font-family:var(--serif);
+  font-weight:600;
+  font-size:clamp(3rem,9vw,6rem);
+  line-height:.98;
+  letter-spacing:-.02em;
+  margin:0 0 1.6rem;
+  color:var(--ink);
+}
+.hero h1 em{
+  font-style:italic;
+  color:var(--accent);
+}
+.lead{
+  font-size:clamp(1.12rem,2.3vw,1.42rem);
+  line-height:1.6;
+  color:var(--ink-soft);
+  max-width:46ch;
+  margin:0 0 2.2rem;
+  font-style:italic;
+}
+.hero-actions{display:flex; gap:.9rem; flex-wrap:wrap; margin-bottom:3rem}
+
+.hero-facts{
+  list-style:none;
+  margin:0; padding:1.6rem 0 0;
+  border-top:1px solid var(--line);
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+  gap:1.4rem;
+}
+.hero-facts li{display:flex; flex-direction:column; gap:.15rem; position:relative; padding-left:.9rem}
+.hero-facts li::before{
+  content:"";
+  position:absolute;
+  left:0; top:.45em;
+  width:4px; height:4px;
+  background:var(--brass);
+  transform:rotate(45deg);
+}
+.hero-facts li:nth-child(1)::before{background:var(--accent)}
+.hero-facts li:nth-child(2)::before{background:var(--plum)}
+.hero-facts li:nth-child(3)::before{background:var(--indigo)}
+.hero-facts li:nth-child(4)::before{background:var(--sage)}
+.hero-facts strong{
+  font-family:var(--serif);
+  font-size:1.28rem;
+  font-weight:600;
+  color:var(--accent);
+  letter-spacing:-.01em;
+}
+.hero-facts span{
+  font-family:var(--sans);
+  font-size:.78rem;
+  color:var(--muted);
+  letter-spacing:.02em;
+}
+
+/* ---------- Bottoni ---------- */
+.btn{
+  display:inline-block;
+  font-family:var(--sans);
+  font-size:.86rem;
+  font-weight:500;
+  letter-spacing:.07em;
+  text-transform:uppercase;
+  padding:.85rem 1.6rem;
+  border-radius:2px;
+  text-decoration:none;
+  border:1px solid transparent;
+  transition:background .22s, color .22s, border-color .22s, transform .12s;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--accent); color:#fff}
+.btn-primary:hover{background:var(--accent-soft)}
+.btn-ghost{border-color:var(--ink); color:var(--ink)}
+.btn-ghost:hover{background:var(--ink); color:var(--paper)}
+.btn-full{display:block; text-align:center; width:100%}
+
+/* ---------- Facce (sezione scura) ---------- */
+.facets{
+  background:var(--ink);
+  color:var(--paper);
+  padding:3.6rem 1.6rem 3.2rem;
+  position:relative;
+  overflow:hidden;
+}
+/* traccia organica di fondo */
+.facets::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:
+    repeating-linear-gradient(115deg,
+      rgba(168,133,63,.05) 0 1px, transparent 1px 26px),
+    radial-gradient(500px 300px at 90% 10%, rgba(90,52,72,.35) 0%, transparent 70%),
+    radial-gradient(500px 300px at 5% 95%, rgba(92,107,82,.3) 0%, transparent 70%);
+  pointer-events:none;
+}
+.facets-inner{position:relative; max-width:var(--max); margin:0 auto}
+.facets-intro{
+  font-family:var(--serif);
+  font-style:italic;
+  font-size:clamp(1.05rem,2vw,1.3rem);
+  line-height:1.6;
+  color:#e6dccd;
+  max-width:58ch;
+  margin:0 0 2.6rem;
+}
+.facets-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(215px,1fr));
+  gap:0;
+}
+.facet{
+  padding:1.4rem 1.5rem 1.5rem 0;
+  border-top:1px solid rgba(250,247,242,.18);
+  border-right:1px solid rgba(250,247,242,.12);
+  padding-right:1.5rem;
+  transition:background .25s;
+  position:relative;
+}
+.facet:nth-child(3n){border-right:none}
+.facet-num{
+  font-family:var(--sans);
+  font-size:.68rem;
+  letter-spacing:.2em;
+  color:var(--brass);
+  display:block;
+  margin-bottom:.7rem;
+}
+.facet h3{
+  font-family:var(--serif);
+  font-size:1.24rem;
+  font-weight:600;
+  margin:0 0 .4rem;
+  color:var(--paper);
+  display:flex;
+  align-items:center;
+  gap:.55rem;
+}
+/* simbolo tematico per ogni faccia */
+.facet h3::before{
+  content:"";
+  width:9px; height:9px;
+  flex:none;
+  border:1px solid currentColor;
+}
+.facet:nth-child(1) h3::before{
+  background:
+    linear-gradient(45deg, currentColor 25%, transparent 25%, transparent 75%, currentColor 75%),
+    linear-gradient(45deg, currentColor 25%, transparent 25%, transparent 75%, currentColor 75%);
+  background-size:5px 5px;
+  background-position:0 0, 2.5px 2.5px;
+}
+.facet:nth-child(1) h3{color:#d98b84}
+.facet:nth-child(2) h3{color:#9fb0cc}
+.facet:nth-child(2) h3::before{border-radius:50%; border-style:dotted}
+.facet:nth-child(3) h3{color:#c9b070}
+.facet:nth-child(3) h3::before{background:currentColor; border-radius:1px}
+.facet:nth-child(4) h3{color:#c39ab0}
+.facet:nth-child(4) h3::before{border-radius:50% 50% 50% 0; transform:rotate(-45deg)}
+.facet:nth-child(5) h3{color:#a7bf9c}
+.facet:nth-child(5) h3::before{border-radius:50% 0 50% 0}
+.facet:nth-child(6) h3{color:#d8a98f}
+.facet:nth-child(6) h3::before{border-radius:0 50% 50% 50%}
+.facet p{
+  font-family:var(--sans);
+  font-size:.83rem;
+  line-height:1.6;
+  color:#bdb2a2;
+  margin:0;
+}
+.facet:hover{background:rgba(168,133,63,.09)}
+
+/* ---------- Sezioni ---------- */
+.section{
+  max-width:var(--max);
+  margin:0 auto;
+  padding:5rem 1.6rem;
+}
+.section-alt{
+  max-width:none;
+  background:var(--paper-alt);
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+  padding-left:0; padding-right:0;
+  position:relative;
+}
+.section-alt > *{
+  max-width:var(--max);
+  margin-left:auto; margin-right:auto;
+  padding-left:1.6rem; padding-right:1.6rem;
+}
+.section-accent{
+  max-width:none;
+  background:linear-gradient(180deg, var(--paper-deep) 0%, #efe6d8 100%);
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+  position:relative;
+  overflow:hidden;
+}
+.section-accent::before{
+  content:"";
+  position:absolute;
+  right:-60px; bottom:-60px;
+  width:300px; height:300px;
+  border:1px solid rgba(168,133,63,.25);
+  border-radius:50%;
+  opacity:.7;
+}
+.section-accent > *{
+  max-width:var(--max);
+  margin-left:auto; margin-right:auto;
+  padding-left:1.6rem; padding-right:1.6rem;
+  position:relative;
+}
+.section-kicker{
+  font-family:var(--sans);
+  font-size:.7rem;
+  letter-spacing:.22em;
+  text-transform:uppercase;
+  color:var(--accent);
+  margin:0 0 .7rem;
+  display:flex;
+  align-items:center;
+  gap:.7rem;
+}
+.section-kicker::after{
+  content:"";
+  flex:1;
+  max-width:3rem;
+  height:1px;
+  background:var(--brass);
+  opacity:.5;
+}
+.section h2{
+  font-family:var(--serif);
+  font-weight:600;
+  font-size:clamp(2rem,4.6vw,3rem);
+  line-height:1.1;
+  letter-spacing:-.015em;
+  margin:0 0 1.8rem;
+  color:var(--ink);
+}
+.section h2::after{
+  content:"";
+  display:block;
+  width:3.2rem;
+  height:2px;
+  background:var(--brass);
+  margin-top:1rem;
+}
+.section h3{
+  font-family:var(--serif);
+  font-size:1.4rem;
+  font-weight:600;
+  margin:2.8rem 0 .9rem;
+  color:var(--ink);
+  display:flex;
+  align-items:center;
+  gap:.7rem;
+}
+.section h3::after{
+  content:"";
+  flex:1;
+  height:1px;
+  background:linear-gradient(90deg, var(--line), transparent);
+}
+.section h4{
+  font-family:var(--serif);
+  font-size:1.2rem;
+  font-weight:600;
+  line-height:1.28;
+  margin:0 0 .4rem;
+  color:var(--ink);
+}
+.section-lead{
+  font-family:var(--serif);
+  font-style:italic;
+  font-size:1.16rem;
+  line-height:1.6;
+  color:var(--ink-soft);
+  max-width:60ch;
+  margin:0 0 2.6rem;
+}
+p{margin:0 0 1.15rem}
+
+.drop::first-letter{
+  font-family:var(--serif);
+  font-size:3.5rem;
+  line-height:.86;
+  font-weight:600;
+  color:var(--accent);
+  float:left;
+  padding:.08em .12em 0 0;
+}
+
+.grid-2{
+  display:grid;
+  grid-template-columns:1.4fr 1fr;
+  gap:3.4rem;
+  align-items:start;
+}
+
+/* ---------- Citazione ---------- */
+.card-quote{
+  background:#fff;
+  border:1px solid var(--line);
+  border-top:3px solid var(--brass);
+  padding:2rem 1.9rem;
+  border-radius:2px;
+  box-shadow:0 10px 30px rgba(22,19,15,.05);
+}
+.card-quote blockquote{
+  margin:0 0 1rem;
+  font-family:var(--serif);
+  font-style:italic;
+  font-size:1.14rem;
+  line-height:1.6;
+  color:var(--ink-soft);
+}
+.card-quote blockquote::before{
+  content:"“";
+  font-size:2.4rem;
+  line-height:0;
+  color:var(--brass);
+  vertical-align:-.15em;
+  margin-right:.1em;
+}
+.card-quote cite{
+  font-family:var(--sans);
+  font-size:.76rem;
+  font-style:normal;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:var(--muted);
+}
+
+/* ---------- Card opere ---------- */
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(285px,1fr));
+  gap:1.4rem;
+  margin-bottom:.5rem;
+}
+.card{
+  background:#fff;
+  border:1px solid var(--line);
+  padding:1.7rem 1.7rem 1.5rem;
+  border-radius:2px;
+  display:flex;
+  flex-direction:column;
+  transition:box-shadow .25s, border-color .25s, transform .25s;
+}
+.card::before{
+  content:"";
+  position:absolute;
+  top:0; left:0;
+  width:100%; height:2px;
+  background:linear-gradient(90deg, var(--accent), var(--brass));
+  transform:scaleX(0);
+  transform-origin:left;
+  transition:transform .35s ease;
+}
+.card:hover{
+  box-shadow:0 14px 36px rgba(22,19,15,.08);
+  transform:translateY(-3px);
+}
+.card:hover::before{transform:scaleX(1)}
+.card p{font-size:.98rem; line-height:1.62; color:var(--ink-soft); margin:0}
+.card .card-link{
+  margin-top:auto;
+  padding-top:1rem;
+  font-family:var(--sans);
+  font-size:.83rem;
+  letter-spacing:.05em;
+}
+.card .card-link a{text-decoration:none; border-bottom:1px solid var(--brass); padding-bottom:1px}
+.card-feature{background:linear-gradient(160deg,#fff 0%, #fdf8f0 100%); border-color:var(--paper-deep)}
+.meta{
+  font-family:var(--sans);
+  font-size:.71rem;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:var(--brass);
+  margin:0 0 .75rem !important;
+}
+/* colore del filetto per ambito */
+#opere h3:nth-of-type(1) ~ .cards .card::before{background:linear-gradient(90deg, var(--accent), var(--brass))}
+#opere h3:nth-of-type(2) ~ .cards .card::before{background:linear-gradient(90deg, var(--indigo), var(--brass))}
+#opere h3:nth-of-type(3) ~ .cards .card::before{background:linear-gradient(90deg, var(--sage), var(--brass))}
+em{font-style:italic}
+
+/* ---------- Attività ---------- */
+.activity-list{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(310px,1fr));
+  gap:0 2.8rem;
+}
+.activity{
+  border-top:1px solid var(--line);
+  padding-top:1.3rem;
+  margin-bottom:1.7rem;
+  position:relative;
+}
+.activity::after{
+  content:"";
+  position:absolute;
+  top:-3px; left:0;
+  width:26px; height:5px;
+  background:var(--brass);
+  opacity:.45;
+}
+.activity:nth-child(1)::after{background:var(--accent)}
+.activity:nth-child(2)::after{background:var(--indigo)}
+.activity:nth-child(3)::after{background:var(--plum)}
+.activity:nth-child(4)::after{background:var(--accent-soft)}
+.activity:nth-child(5)::after{background:var(--sage)}
+.activity:nth-child(6)::after{background:var(--brass)}
+.activity h3{
+  margin:0 0 .5rem;
+  font-size:1.2rem;
+  display:flex;
+  align-items:baseline;
+  gap:.6rem;
+}
+.activity h3::before{content:"—"; color:var(--brass); font-weight:400}
+.activity h3::after{display:none}
+.activity p{font-size:.97rem; line-height:1.62; color:var(--ink-soft); margin:0}
+
+/* ---------- Presenza ---------- */
+.presence-list{
+  list-style:none;
+  padding:0;
+  margin:0 0 1.4rem;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:1.3rem;
+}
+.presence-list li{
+  background:#fff;
+  border:1px solid var(--line);
+  border-left:3px solid var(--accent);
+  padding:1.5rem 1.7rem;
+  border-radius:2px;
+  transition:box-shadow .25s, transform .25s;
+}
+.presence-list li:first-child{border-left-color:var(--accent)}
+.presence-list li:last-child{border-left-color:var(--indigo)}
+.presence-list li:hover{
+  box-shadow:0 12px 30px rgba(22,19,15,.07);
+  transform:translateY(-2px);
+}
+.presence-list a{
+  font-family:var(--serif);
+  font-size:1.16rem;
+  font-weight:600;
+  text-decoration:none;
+  display:block;
+  margin-bottom:.35rem;
+  color:var(--ink);
+}
+.presence-list a:hover{color:var(--accent)}
+.presence-note{
+  font-family:var(--sans);
+  font-size:.82rem;
+  line-height:1.55;
+  color:var(--muted);
+  display:block;
+}
+
+/* ---------- Sostieni ---------- */
+.check-list{list-style:none; padding:0; margin:0 0 1rem}
+.check-list li{
+  position:relative;
+  padding-left:1.7rem;
+  margin-bottom:.6rem;
+  font-size:.98rem;
+  color:var(--ink-soft);
+}
+.check-list li::before{
+  content:"";
+  position:absolute;
+  left:0; top:.55em;
+  width:5px; height:5px;
+  background:var(--brass);
+  transform:rotate(45deg);
+}
+.card-campaign{
+  background:#fff;
+  border:1px solid var(--line);
+  border-top:3px solid var(--accent);
+  padding:2rem 1.9rem;
+  border-radius:2px;
+  box-shadow:0 14px 40px rgba(22,19,15,.07);
+}
+.card-campaign h3{margin-top:0; font-size:1.15rem}
+.card-campaign h3 + p{margin-bottom:1.1rem; font-size:.97rem; color:var(--ink-soft)}
+.card-campaign hr{border:none; border-top:1px solid var(--line-soft); margin:1.7rem 0}
+.small{font-family:var(--sans); font-size:.79rem; line-height:1.6; color:var(--muted)}
+.trasparenza{
+  margin-top:3rem;
+  padding-top:1.8rem;
+  border-top:1px solid var(--line);
+}
+.trasparenza h3{margin-top:0; font-size:1.1rem}
+.trasparenza h3::after{display:none}
+.trasparenza p{font-size:.95rem; color:var(--ink-soft); max-width:72ch}
+
+/* ---------- Contatti ---------- */
+.contact-list{
+  list-style:none;
+  padding:0;
+  margin:0 0 1.6rem;
+  font-size:1.04rem;
+}
+.contact-list li{
+  margin-bottom:.7rem;
+  display:flex;
+  gap:1rem;
+  align-items:baseline;
+  flex-wrap:wrap;
+}
+.contact-list strong{
+  font-family:var(--sans);
+  font-size:.72rem;
+  letter-spacing:.15em;
+  text-transform:uppercase;
+  color:var(--muted);
+  min-width:8rem;
+  flex:none;
+}
+a{color:var(--accent)}
+a:hover{color:var(--accent-soft)}
+
+/* ---------- Footer ---------- */
+.site-footer{
+  border-top:1px solid var(--line);
+  background:var(--ink);
+  color:var(--paper);
+  padding:3.2rem 1.6rem 2.6rem;
+  position:relative;
+  overflow:hidden;
+}
+.site-footer::before{
+  content:"";
+  position:absolute;
+  left:50%; top:0;
+  transform:translateX(-50%);
+  width:min(560px,80%);
+  height:1px;
+  background:linear-gradient(90deg, transparent, var(--brass), transparent);
+}
+.site-footer::after{
+  content:"";
+  position:absolute;
+  left:0; right:0; top:0;
+  height:8px;
+  background-image:
+    linear-gradient(45deg, rgba(250,247,242,.06) 25%, transparent 25%, transparent 75%, rgba(250,247,242,.06) 75%),
+    linear-gradient(45deg, rgba(250,247,242,.06) 25%, transparent 25%, transparent 75%, rgba(250,247,242,.06) 75%);
+  background-size:16px 16px;
+  background-position:0 0, 8px 8px;
+}
+.footer-inner{max-width:var(--max); margin:0 auto; text-align:center; position:relative}
+.footer-name{
+  font-family:var(--serif);
+  font-size:1.5rem;
+  font-weight:600;
+  letter-spacing:.01em;
+  margin:0 0 .3rem;
+  color:var(--paper);
+}
+.footer-meta{
+  font-family:var(--sans);
+  font-size:.8rem;
+  letter-spacing:.09em;
+  text-transform:uppercase;
+  color:var(--brass);
+  margin:0 0 1.6rem;
+}
+.site-footer .small{color:#a89c8b; margin:0}
+
+/* ---------- Mobile ---------- */
+@media (max-width:860px){
+  body{font-size:18px}
+  .grid-2{grid-template-columns:1fr; gap:2.2rem}
+  .hero{padding:3.4rem 1.3rem 3rem}
+  .hero-bg::before{display:none}
+  .hero-bg::after{width:180px; height:180px; background-size:45px 45px; background-position:0 0, 22.5px 22.5px}
+  .section{padding:3.2rem 1.3rem}
+  .section-alt > *, .section-accent > *{padding-left:1.3rem; padding-right:1.3rem}
+  .facets{padding:2.8rem 1.3rem}
+  .facet{border-right:none; padding-right:0}
+  .nav-toggle{display:block; order:3}
+  .nav-links{
+    display:none;
+    width:100%;
+    flex-direction:column;
+    gap:.9rem;
+    padding:1.1rem 0 .5rem;
+    border-top:1px solid var(--line);
+    margin-top:.7rem;
+  }
+  .nav-links.open{display:flex}
+  .drop::first-letter{font-size:3rem}
+  .ornament-wheel{height:52px}
+  .ornament-spectacle{height:64px}
+}
+
+/* rispetto delle preferenze di riduzione del movimento */
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important; animation:none !important}
+  html{scroll-behavior:auto}
+}
+  </style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="brand" href="#top">
+      <span class="brand-mark">RG</span>
+      <span class="brand-text">Raimondo Galante</span>
+    </a>
+    <button class="nav-toggle" aria-label="Apri il menu" aria-expanded="false">☰</button>
+    <ul class="nav-links">
+      <li><a href="#profilo">Profilo</a></li>
+      <li><a href="#opere">Opere</a></li>
+      <li><a href="#attivita">Attività</a></li>
+      <li><a href="#presenza">Presenza</a></li>
+      <li><a href="#sostieni">Sostieni</a></li>
+      <li><a href="#contatti">Contatti</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <p class="eyebrow">Ferrara · Filosofia · Poesia · Scacchi · Divulgazione</p>
+      <h1>Raimondo<br/>Galante</h1>
+      <p class="lead">
+        Filosofo, poeta e scrittore. Studio Guy Debord e il situazionismo,
+        scrivo saggi e versi, insegno scacchi e porto la cultura fuori dalle aule.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#sostieni">Sostieni il progetto</a>
+        <a class="btn btn-ghost" href="#opere">Scopri le opere</a>
+      </div>
+      <ul class="hero-facts">
+        <li><strong>1971</strong><span>nato a Venezia</span></li>
+        <li><strong>Filosofia</strong><span>laureato a Ferrara</span></li>
+        <li><strong>Debord</strong><span>studioso del situazionismo</span></li>
+        <li><strong>FIDE</strong><span>istruttore di scacchi</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ornamento: cerchio dello spettacolo — Debord -->
+  <div class="ornament-spectacle" aria-hidden="true"></div>
+
+  <!-- ===================== FACCE ===================== -->
+  <section class="facets">
+    <div class="facets-inner">
+      <p class="facets-intro">
+        Un percorso poliedrico per scelta, non per dispersione: sei ambiti che si
+        alimentano a vicenda, la stessa curiosità che cambia forma.
+      </p>
+      <div class="facets-grid">
+        <article class="facet">
+          <span class="facet-num">01</span>
+          <h3>Filosofia</h3>
+          <p>Debord, il situazionismo, il tecnosituazionismo contemporaneo.</p>
+        </article>
+        <article class="facet">
+          <span class="facet-num">02</span>
+          <h3>Poesia</h3>
+          <p>Raccolte e testi, letture pubbliche, reading e finissage.</p>
+        </article>
+        <article class="facet">
+          <span class="facet-num">03</span>
+          <h3>Scacchi</h3>
+          <p>Istruttore con punteggio FIDE, al Circolo Scacchistico Estense.</p>
+        </article>
+        <article class="facet">
+          <span class="facet-num">04</span>
+          <h3>Esoterico e olistico</h3>
+          <p>Tarologia e discipline simboliche come sistemi di senso.</p>
+        </article>
+        <article class="facet">
+          <span class="facet-num">05</span>
+          <h3>Arte e teatro</h3>
+          <p>Mav — Movimento Arte Vaporizzata, performance e scena.</p>
+        </article>
+        <article class="facet">
+          <span class="facet-num">06</span>
+          <h3>Giornalismo</h3>
+          <p>Asino Rosso, Non Quotidiano, collaborazioni culturali.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ornamento: quadrante dei tarocchi -->
+  <div class="ornament-wheel" aria-hidden="true">
+    <span class="wheel"><span class="wheel-spokes"></span></span>
+  </div>
+
+  <!-- ===================== PROFILO ===================== -->
+  <section id="profilo" class="section">
+    <p class="section-kicker">01 — Profilo</p>
+    <h2>Chi sono</h2>
+    <div class="grid-2">
+      <div>
+        <p class="drop">
+          Mi chiamo Raimondo Galante, sono nato a Venezia, al Lido, il 28 novembre 1971,
+          e vivo e lavoro a Ferrara, dove mi sono laureato in Filosofia presso l'Università
+          degli Studi di Ferrara, con una tesi sulla <em>Società dello Spettacolo</em> di
+          Guy Debord, poi pubblicata in volume.
+        </p>
+        <p>
+          Il mio percorso è poliedrico per scelta, non per dispersione: dalla saggistica
+          filosofica alla poesia, dagli scacchi alle discipline olistiche, dal teatro
+          alla collaborazione con riviste culturali. Ogni ambito alimenta gli altri.
+        </p>
+        <p>
+          Il filo conduttore è il rapporto tra rappresentazione e realtà: come le immagini,
+          i media e le narrazioni costruiscono il mondo in cui viviamo, e come si possa
+          attraversarle con consapevolezza critica.
+        </p>
+      </div>
+      <aside class="card-quote">
+        <blockquote>
+          «La scrittura è per me la massima espressione della mia natura e della mia
+          attitudine letteraria, artistica, filosofica ed intellettuale.»
+        </blockquote>
+        <cite>Raimondo Galante</cite>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ornamento: scacchiera -->
+  <div class="ornament-chess" aria-hidden="true"></div>
+
+  <!-- ===================== OPERE ===================== -->
+  <section id="opere" class="section section-alt">
+    <p class="section-kicker">02 — Opere</p>
+    <h2>Il catalogo</h2>
+
+    <h3>Saggistica</h3>
+    <div class="cards">
+      <article class="card card-feature">
+        <h4>La Società della Rappresentazione secondo Debord</h4>
+        <p class="meta">Saggio · Edizioni Tracce · dalla tesi di laurea</p>
+        <p>
+          Un percorso dentro <em>La société du spectacle</em>: dalla critica della merce
+          all'analisi dello spettacolo come forma compiuta di dominio. Il punto di partenza
+          del mio lavoro su Debord.
+        </p>
+      </article>
+      <article class="card">
+        <h4>Debord 2.0 e la Internet Society</h4>
+        <p class="meta">Saggio · attualizzazione</p>
+        <p>
+          Cosa resta dello spettacolo nell'epoca dei social network. La rappresentazione
+          diventa algoritmo, il pubblico diventa contenuto, la merce diventa attenzione.
+        </p>
+      </article>
+      <article class="card">
+        <h4>Tecnosituazionismo</h4>
+        <p class="meta">Lettura critica</p>
+        <p>
+          Il ricercatore Carlo Mazzucchelli mi ha inserito tra i principali esponenti
+          del tecnosituazionismo contemporaneo: la critica situazionista applicata
+          alle tecnologie digitali.
+        </p>
+      </article>
+    </div>
+
+    <h3>Poesia</h3>
+    <div class="cards">
+      <article class="card card-feature">
+        <h4>Viaggi in mondi immaginari</h4>
+        <p class="meta">Raccolta poetica · Collezione Letteraria APS</p>
+        <p>
+          Una raccolta che attraversa i territori dell'immaginazione come luoghi reali,
+          dove pensiero e desiderio si generano a vicenda.
+        </p>
+      </article>
+      <article class="card">
+        <h4>Orgoglio · Desolazione</h4>
+        <p class="meta">Testi poetici</p>
+        <p>Due polarità emotive che si specchiano: la costruzione di sé e la sua caduta.</p>
+      </article>
+      <article class="card">
+        <h4>Fontana della musica</h4>
+        <p class="meta">Testo poetico</p>
+        <p>Il suono come fonte e come forma: poesia che ascolta prima di parlare.</p>
+      </article>
+    </div>
+
+    <h3>Articoli e scritti</h3>
+    <div class="cards">
+      <article class="card">
+        <h4>Non Quotidiano</h4>
+        <p class="meta">Magazine culturale · collaborazione continuativa</p>
+        <p>Articoli di analisi culturale e filosofica, raccolti per autore.</p>
+        <p class="card-link"><a href="https://www.nonquotidiano.it/author/raimondo-galante/" rel="noopener">Leggi gli articoli →</a></p>
+      </article>
+      <article class="card">
+        <h4>Asino Rosso</h4>
+        <p class="meta">Quotidiano futurista online · Mav</p>
+        <p>
+          Collaborazioni con il quotidiano del Movimento Arte Vaporizzata, di cui faccio
+          parte insieme a diverse associazioni culturali.
+        </p>
+      </article>
+      <article class="card">
+        <h4>Traduzioni</h4>
+        <p class="meta">Editoria cartacea e digitale</p>
+        <p>Traduzioni e scritti pubblicati in volume, in formato cartaceo e digitale.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===================== ATTIVITÀ ===================== -->
+  <section id="attivita" class="section">
+    <p class="section-kicker">03 — Attività</p>
+    <h2>Sul campo</h2>
+    <div class="activity-list">
+      <div class="activity">
+        <h3>Scacchi</h3>
+        <p>
+          Giocatore e istruttore di scacchi con punteggio FIDE registrato, presso il
+          <strong>Circolo Scacchistico Estense</strong>. Lezioni, tornei e divulgazione
+          del gioco come palestra di pensiero strategico.
+        </p>
+      </div>
+      <div class="activity">
+        <h3>Rassegne, reading e finissage</h3>
+        <p>
+          Partecipo regolarmente a rassegne culturali, letture pubbliche e finissage
+          artistici in tutta Italia. Nel 2019 ho tenuto una performance dialettica
+          aperta al pubblico.
+        </p>
+      </div>
+      <div class="activity">
+        <h3>Tarologia e discipline olistiche</h3>
+        <p>
+          Studio e pratica della tarologia e delle materie olistiche, lette come
+          sistemi simbolici di interpretazione e conoscenza di sé.
+        </p>
+      </div>
+      <div class="activity">
+        <h3>Teatro e performance</h3>
+        <p>
+          Collaborazioni teatrali come autore e interprete: la parola filosofica
+          messa in scena, il testo che diventa corpo.
+        </p>
+      </div>
+      <div class="activity">
+        <h3>Giornalismo e critica</h3>
+        <p>
+          Collaboro con riviste e testate culturali, tra cui <strong>Asino Rosso</strong>
+          e <strong>Non Quotidiano</strong>, e con diverse associazioni culturali.
+        </p>
+      </div>
+      <div class="activity">
+        <h3>Divulgazione e insegnamento</h3>
+        <p>
+          Lezioni, incontri e materiali divulgativi su filosofia, storia, scienze e
+          letteratura — per rendere accessibile ciò che di solito resta chiuso nei manuali.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ornamento: linea poetica -->
+  <div class="ornament-verse" aria-hidden="true"></div>
+
+  <!-- ===================== PRESENZA ===================== -->
+  <section id="presenza" class="section section-alt">
+    <p class="section-kicker">04 — Presenza</p>
+    <h2>Dove trovarmi</h2>
+    <p class="section-lead">
+      Le mie schede, i miei testi e le collaborazioni pubblicate. Questo sito ne è il
+      punto di raccolta: ogni altra pagina è una porta che porta qui.
+    </p>
+    <ul class="presence-list">
+      <li>
+        <a href="https://arteitaliana.org/it/artisti/galante-raimondo/" rel="noopener">
+          Archivio Monografico dell'Arte Italiana
+        </a>
+        <span class="presence-note">Scheda artista: biografia, opere e catalogo</span>
+      </li>
+      <li>
+        <a href="https://www.nonquotidiano.it/author/raimondo-galante/" rel="noopener">
+          Non Quotidiano
+        </a>
+        <span class="presence-note">Magazine culturale — tutti gli articoli</span>
+      </li>
+    </ul>
+    <p class="small">
+      (Quando pubblichi il sito, chiedi all'Archivio Monografico dell'Arte Italiana di
+      inserire il link al tuo sito nella scheda artista: il collegamento diventa reciproco.)
+    </p>
+  </section>
+
+  <!-- ornamento: quadrante dei tarocchi -->
+  <div class="ornament-wheel" aria-hidden="true">
+    <span class="wheel"><span class="wheel-spokes"></span></span>
+  </div>
+
+  <!-- ===================== SOSTIENI ===================== -->
+  <section id="sostieni" class="section section-accent">
+    <p class="section-kicker">05 — Sostieni</p>
+    <h2>Sostieni il lavoro</h2>
+    <p class="section-lead">
+      Il lavoro intellettuale indipendente vive di sostegno diretto. Se il mio percorso
+      ti interessa, puoi contribuire a farlo continuare.
+    </p>
+
+    <div class="grid-2">
+      <div>
+        <h3>Perché sostenere</h3>
+        <p>
+          Scrivo, studio, insegno e porto la cultura in giro per l'Italia da anni,
+          quasi sempre senza un ritorno economico adeguato al lavoro che c'è dietro.
+          Il sostegno dei lettori mi permette di continuare a produrre saggi, poesia,
+          lezioni e materiali divulgativi accessibili a tutti.
+        </p>
+        <h3>A cosa serve</h3>
+        <ul class="check-list">
+          <li>Pubblicazione di nuovi saggi e raccolte poetiche</li>
+          <li>Produzione di materiali divulgativi gratuiti</li>
+          <li>Cura delle attività culturali e delle rassegne</li>
+          <li>Tempo di studio e ricerca, che è il vero costo del lavoro intellettuale</li>
+        </ul>
+        <h3>Come funziona</h3>
+        <p>
+          Il sostegno passa da una piattaforma esterna, che gestisce pagamenti,
+          ricevute e adempimenti. Su questo sito non si effettuano pagamenti e non
+          vengono raccolti dati di pagamento.
+        </p>
+      </div>
+      <div class="card-campaign">
+        <h3>Sostegno continuativo</h3>
+        <p>
+          Un contributo mensile, dell'importo che scegli tu, per sostenere il lavoro
+          nel tempo. È la forma più utile, perché mi permette di programmare.
+        </p>
+        <a class="btn btn-primary btn-full" href="KOFI_URL" rel="noopener">
+          Abbonamento mensile
+        </a>
+        <hr>
+        <h3>Contributo una tantum</h3>
+        <p>Per chi preferisce un gesto singolo, senza impegno ricorrente.</p>
+        <a class="btn btn-ghost btn-full" href="KOFI_URL" rel="noopener">
+          Donazione singola
+        </a>
+        <p class="small">
+          <strong>Da completare:</strong> i due pulsanti puntano ancora a un
+          segnaposto. Quando avrai creato il profilo Ko-fi (o Patreon), sostituisci
+          <code>KOFI_URL</code> con l'indirizzo del tuo profilo: senza quello i
+          pulsanti non portano a nulla.
+        </p>
+      </div>
+    </div>
+
+    <div class="trasparenza">
+      <h3>Trasparenza</h3>
+      <p>
+        Il sostegno è gestito interamente dalla piattaforma, che applica le proprie
+        commissioni e rilascia i documenti fiscali previsti. Su questo sito non si
+        raccolgono pagamenti diretti e non vengono memorizzati dati di pagamento.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===================== CONTATTI ===================== -->
+  <section id="contatti" class="section">
+    <p class="section-kicker">06 — Contatti</p>
+    <h2>Scrivimi</h2>
+    <p>
+      Per inviti a eventi, collaborazioni, lezioni, presentazioni o semplicemente
+      per scrivermi:
+    </p>
+    <ul class="contact-list">
+      <li><strong>Email</strong> <a href="mailto:raimnondog@gmail.com">raimnondog@gmail.com</a></li>
+      <li><strong>Città</strong> Ferrara (Italia)</li>
+      <li><strong>Scheda artista</strong>
+        <a href="https://arteitaliana.org/it/artisti/galante-raimondo/" rel="noopener">Archivio Monografico dell'Arte Italiana</a>
+      </li>
+    </ul>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p class="footer-name">Raimondo Galante</p>
+    <p class="footer-meta">Ferrara · Filosofo, poeta, scrittore</p>
+    <p class="small">© <span id="year"></span> Raimondo Galante. Questo sito non raccoglie pagamenti diretti: il sostegno è gestito da piattaforma esterna.</p>
+  </div>
+</footer>
+
+  <script>
+// Menu mobile + anno corrente nel footer
+(function () {
+  var toggle = document.querySelector('.nav-toggle');
+  var links = document.querySelector('.nav-links');
+
+  if (toggle && links) {
+    toggle.addEventListener('click', function () {
+      var open = links.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    // chiudi il menu quando si clicca una voce
+    links.addEventListener('click', function (e) {
+      if (e.target.tagName === 'A') {
+        links.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }
+
+  var year = document.getElementById('year');
+  if (year) year.textContent = new Date().getFullYear();
+})();
+  </script>
+</body>
+</html>
