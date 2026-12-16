@@ -1,0 +1,1 @@
+Questo è il sito web del Filosofo, Poeta , Scrittore Intellettuale e Artista Raimondo Galantee contiene  le indicazioni e le informazioni più importanti per poter informare il pubblico delle sue molteplici attività e delle sue ricche e variegate  proposte culturali. 
